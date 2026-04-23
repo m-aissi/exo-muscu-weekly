@@ -4,10 +4,12 @@ import { HttpClientModule } from '@angular/common/http'; // Import HttpClientMod
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { BodyMapComponent } from './body-map/body-map.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    BodyMapComponent
   ],
   imports: [
     BrowserModule,

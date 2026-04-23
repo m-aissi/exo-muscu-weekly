@@ -1,8 +1,8 @@
 [
-    {"name":"Bench Press","muscle":["pecs"]},
-    {"name":"Bench Press Incliné","muscle":["pecs"]},
-    {"name":"Bench Press Décliné","muscle":["pecs"]},
-    {"name":"Dev Militaire","muscle":["epaule"]},
-    {"name":"Elevation Latérales","muscle":["epaule"]},
+    {"name":"Bench Press","muscle":["chest"]},
+    {"name":"Bench Press Incliné","muscle":["chest"]},
+    {"name":"Bench Press Décliné","muscle":["chest"]},
+    {"name":"Dev Militaire","muscle":["front-deltoids"]},
+    {"name":"Elevation Latérales","muscle":["front-deltoids"]},
     {"name":"Triceps Corde","muscle":["triceps"]}
 ]

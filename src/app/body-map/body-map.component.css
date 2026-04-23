@@ -1,0 +1,19 @@
+.muscle-svg {
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  filter: drop-shadow(0 0 10px rgba(0,0,0,0.1));
+}
+
+.muscle-group {
+  transition: fill 0.3s ease, opacity 0.2s;
+  cursor: pointer;
+  stroke: #ffffff;
+  stroke-width: 1px;
+}
+
+.muscle-group:hover {
+  opacity: 0.8;
+  stroke: #000000;
+  stroke-width: 2px;
+}
